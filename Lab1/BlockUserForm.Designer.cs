@@ -28,80 +28,80 @@ namespace Lab1
         /// </summary>
         private void InitializeComponent()
         {
-            this.lblTitle = new System.Windows.Forms.Label();
-            this.listBoxUsers = new System.Windows.Forms.ListBox();
-            this.btnBlock = new System.Windows.Forms.Button();
-            this.btnClose = new System.Windows.Forms.Button();
-            this.SuspendLayout();
+            lblTitle = new Label();
+            listBoxUsers = new ListBox();
+            btnBlock = new Button();
+            btnClose = new Button();
+            SuspendLayout();
             // 
             // lblTitle
             // 
-            this.lblTitle.AutoSize = true;
-            this.lblTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point);
-            this.lblTitle.Location = new System.Drawing.Point(50, 20);
-            this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(200, 20);
-            this.lblTitle.TabIndex = 0;
-            this.lblTitle.Text = "Блокировка пользователей";
+            lblTitle.AutoSize = true;
+            lblTitle.Font = new Font("Microsoft Sans Serif", 12F, FontStyle.Bold);
+            lblTitle.Location = new Point(50, 20);
+            lblTitle.Name = "lblTitle";
+            lblTitle.Size = new Size(246, 20);
+            lblTitle.TabIndex = 0;
+            lblTitle.Text = "Блокировка пользователей";
             // 
             // listBoxUsers
             // 
-            this.listBoxUsers.FormattingEnabled = true;
-            this.listBoxUsers.ItemHeight = 15;
-            this.listBoxUsers.Location = new System.Drawing.Point(50, 60);
-            this.listBoxUsers.Name = "listBoxUsers";
-            this.listBoxUsers.Size = new System.Drawing.Size(200, 154);
-            this.listBoxUsers.TabIndex = 1;
-            this.listBoxUsers.SelectedIndexChanged += new System.EventHandler(this.listBoxUsers_SelectedIndexChanged);
+            listBoxUsers.FormattingEnabled = true;
+            listBoxUsers.ItemHeight = 15;
+            listBoxUsers.Location = new Point(50, 60);
+            listBoxUsers.Name = "listBoxUsers";
+            listBoxUsers.Size = new Size(200, 154);
+            listBoxUsers.TabIndex = 1;
+            listBoxUsers.SelectedIndexChanged += listBoxUsers_SelectedIndexChanged;
             // 
             // btnBlock
             // 
-            this.btnBlock.BackColor = System.Drawing.Color.LightGray;
-            this.btnBlock.FlatAppearance.BorderColor = System.Drawing.Color.Gray;
-            this.btnBlock.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Silver;
-            this.btnBlock.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Gainsboro;
-            this.btnBlock.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnBlock.Location = new System.Drawing.Point(50, 230);
-            this.btnBlock.Name = "btnBlock";
-            this.btnBlock.Size = new System.Drawing.Size(100, 30);
-            this.btnBlock.TabIndex = 2;
-            this.btnBlock.Text = "Заблокировать";
-            this.btnBlock.UseVisualStyleBackColor = false;
-            this.btnBlock.Click += new System.EventHandler(this.btnBlock_Click);
+            btnBlock.BackColor = Color.LightGray;
+            btnBlock.FlatAppearance.BorderColor = Color.Gray;
+            btnBlock.FlatAppearance.MouseDownBackColor = Color.Silver;
+            btnBlock.FlatAppearance.MouseOverBackColor = Color.Gainsboro;
+            btnBlock.FlatStyle = FlatStyle.Flat;
+            btnBlock.Location = new Point(50, 230);
+            btnBlock.Name = "btnBlock";
+            btnBlock.Size = new Size(119, 30);
+            btnBlock.TabIndex = 2;
+            btnBlock.Text = "Заблокировать";
+            btnBlock.UseVisualStyleBackColor = false;
+            btnBlock.Click += btnBlock_Click;
             // 
             // btnClose
             // 
-            this.btnClose.BackColor = System.Drawing.Color.LightGray;
-            this.btnClose.FlatAppearance.BorderColor = System.Drawing.Color.Gray;
-            this.btnClose.FlatAppearance.MouseDownBackColor = System.Drawing.Color.Silver;
-            this.btnClose.FlatAppearance.MouseOverBackColor = System.Drawing.Color.Gainsboro;
-            this.btnClose.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnClose.Location = new System.Drawing.Point(160, 230);
-            this.btnClose.Name = "btnClose";
-            this.btnClose.Size = new System.Drawing.Size(75, 30);
-            this.btnClose.TabIndex = 3;
-            this.btnClose.Text = "Закрыть";
-            this.btnClose.UseVisualStyleBackColor = false;
-            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
+            btnClose.BackColor = Color.LightGray;
+            btnClose.FlatAppearance.BorderColor = Color.Gray;
+            btnClose.FlatAppearance.MouseDownBackColor = Color.Silver;
+            btnClose.FlatAppearance.MouseOverBackColor = Color.Gainsboro;
+            btnClose.FlatStyle = FlatStyle.Flat;
+            btnClose.Location = new Point(175, 230);
+            btnClose.Name = "btnClose";
+            btnClose.Size = new Size(75, 30);
+            btnClose.TabIndex = 3;
+            btnClose.Text = "Закрыть";
+            btnClose.UseVisualStyleBackColor = false;
+            btnClose.Click += btnClose_Click;
             // 
             // BlockUserForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.WhiteSmoke;
-            this.ClientSize = new System.Drawing.Size(300, 280);
-            this.Controls.Add(this.btnClose);
-            this.Controls.Add(this.btnBlock);
-            this.Controls.Add(this.listBoxUsers);
-            this.Controls.Add(this.lblTitle);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.Name = "BlockUserForm";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "Блокировка пользователей";
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.WhiteSmoke;
+            ClientSize = new Size(300, 280);
+            Controls.Add(btnClose);
+            Controls.Add(btnBlock);
+            Controls.Add(listBoxUsers);
+            Controls.Add(lblTitle);
+            FormBorderStyle = FormBorderStyle.FixedDialog;
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "BlockUserForm";
+            StartPosition = FormStartPosition.CenterParent;
+            Text = "Блокировка пользователей";
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
